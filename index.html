@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Web Semikondukto - Penganalisis Semikonduktor</title>
+<title>Web semikonduktor - Penganalisis semikonduktor</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500&family=Fira+Sans:wght@400;500;600;700&family=Playfair+Display+SC:wght@700;900&display=swap" rel="stylesheet">
 <style>
@@ -93,7 +93,7 @@ footer h2{margin-bottom:10px}
       <a href="#pengolahan">Pengolahan &amp; Sumber Data</a><a href="#metode">Metode &amp; ML</a><a href="#visualisasi">Visualisasi</a>
       <a href="#panduan">Panduan / Help</a><a href="#dokumentasi">Dokumentasi</a><a href="#tim">Tim</a>
       <a class="cta" href="aplikasi.html">Aplikasi</a>
-      <a class="out" href="https://github.com/dearizkyaulia16-netizen/web-semikondukto" target="_blank" rel="noopener">Keluar</a>
+      <a class="out" href="https://github.com/dearizkyaulia16-netizen/web-semikonduktor" target="_blank" rel="noopener">Keluar</a>
     </div>
   </div>
 </nav>
@@ -101,13 +101,13 @@ footer h2{margin-bottom:10px}
 <header class="hero" id="beranda">
   <div class="wrap">
     <div class="label">Analisis Karakteristik Listrik Silikon Tipe-P</div>
-    <h1>Web Semikondukto</h1>
-    <p>Aplikasi web untuk mengunggah data suhu dan resistivitas semikondukto, menghitung konduktivitas, menampilkan grafik, lalu menganalisis dengan regresi linear dan Arrhenius untuk mendapatkan energi aktivasi.</p>
+    <h1>Web semikonduktor</h1>
+    <p>Aplikasi web untuk mengunggah data suhu dan resistivitas semikonduktor, menghitung konduktivitas, menampilkan grafik, lalu menganalisis dengan regresi linear dan Arrhenius untuk mendapatkan energi aktivasi.</p>
     <div class="meta">Data 9.901 titik &middot; Python (Flask) &amp; JavaScript &middot; Kelas Fisika B, Universitas Pendidikan Indonesia</div>
     <div class="btns">
       <a class="btn p" href="aplikasi.html">Buka Aplikasi</a>
-      <a class="btn s" href="https://github.com/dearizkyaulia16-netizen/web-semikondukto/releases/latest" target="_blank" rel="noopener">GUI Desktop</a>
-      <a class="btn s" href="https://github.com/dearizkyaulia16-netizen/web-semikondukto" target="_blank" rel="noopener">Kode di GitHub</a>
+      <a class="btn s" href="https://github.com/dearizkyaulia16-netizen/web-semikonduktor/releases/latest" target="_blank" rel="noopener">GUI Desktop</a>
+      <a class="btn s" href="https://github.com/dearizkyaulia16-netizen/web-semikonduktor" target="_blank" rel="noopener">Kode di GitHub</a>
       <a class="btn s" href="#tentang">Lihat Informasi Proyek</a>
     </div>
   </div>
@@ -180,10 +180,10 @@ footer h2{margin-bottom:10px}
   <div class="wrap"><div class="box">
     <div class="label">04 / Metode dan Analisis Lanjut</div>
     <h2>Dua model regresi</h2>
-    <p class="lead">Resistivitas semikondukto turun saat suhu naik karena pembawa muatan bertambah. Dua model dibandingkan untuk melihat mana yang paling sesuai dengan data.</p>
+    <p class="lead">Resistivitas semikonduktor turun saat suhu naik karena pembawa muatan bertambah. Dua model dibandingkan untuk melihat mana yang paling sesuai dengan data.</p>
     <div class="grid">
       <div class="card"><div class="label">Konsep 01</div><h3>Regresi linear</h3><div class="formula">&rho; = a&middot;T + b</div><p>Garis lurus. Sederhana, tetapi kurang cocok karena bisa menghasilkan resistivitas negatif pada suhu tinggi.</p></div>
-      <div class="card"><div class="label">Konsep 02</div><h3>Regresi Arrhenius</h3><div class="formula">ln &rho; = ln &rho;&#8320; + (Ea/k)(1/T)</div><p>Model fisis semikondukto. Kemiringan &times; k memberi energi aktivasi Ea, dengan k = 8,617&times;10<sup>&minus;5</sup> eV/K.</p></div>
+      <div class="card"><div class="label">Konsep 02</div><h3>Regresi Arrhenius</h3><div class="formula">ln &rho; = ln &rho;&#8320; + (Ea/k)(1/T)</div><p>Model fisis semikonduktor. Kemiringan &times; k memberi energi aktivasi Ea, dengan k = 8,617&times;10<sup>&minus;5</sup> eV/K.</p></div>
       <div class="card"><div class="label">Konsep 03</div><h3>Validasi literatur</h3><p>Celah pita Si &asymp; 1,12 eV sehingga Ea intrinsik &asymp; Eg/2 = 0,56 eV. Hasil regresi dibandingkan dengan nilai ini.</p></div>
     </div>
     <div class="stats">
@@ -239,7 +239,7 @@ flowchart TD
   A([Pengguna]) --> B[Buka website di GitHub Pages]
   B --> C[Halaman utama]
   C --> D[Klik tombol Aplikasi]
-  D --> E[Aplikasi Web Semikondukto]
+  D --> E[Aplikasi Web semikonduktor]
   E --> F[Dataset dimuat otomatis atau diunggah]
   F --> G[JavaScript memproses data di browser]
   G --> H[Tabel, grafik, dan regresi tampil]
@@ -317,7 +317,7 @@ flowchart TD
       <tr><td>Mata kuliah</td><td>Algoritma dan Pemrograman</td></tr>
       <tr><td>Kelas</td><td>Fisika B, Universitas Pendidikan Indonesia</td></tr>
       <tr><td>Teknologi</td><td>HTML, CSS, JavaScript, Chart.js, Python, Flask, numpy, pandas</td></tr>
-      <tr><td>Kode sumber</td><td><a href="https://github.com/dearizkyaulia16-netizen/web-semikondukto" target="_blank" rel="noopener">Lihat repository GitHub</a></td></tr>
+      <tr><td>Kode sumber</td><td><a href="https://github.com/dearizkyaulia16-netizen/web-semikonduktor" target="_blank" rel="noopener">Lihat repository GitHub</a></td></tr>
     </table>
   </div></div>
 </section>
@@ -337,11 +337,11 @@ flowchart TD
   <div class="wrap"><div class="box" style="text-align:center">
     <div class="label">09 / Akses Program</div>
     <h2>Siap mencoba?</h2>
-    <p class="lead" style="margin:0 auto 6px">Masuk langsung ke aplikasi Web Semikondukto, atau lihat kode sumbernya di GitHub.</p>
+    <p class="lead" style="margin:0 auto 6px">Masuk langsung ke aplikasi Web semikonduktor, atau lihat kode sumbernya di GitHub.</p>
     <div class="btns" style="justify-content:center">
       <a class="btn p" href="aplikasi.html">Buka Aplikasi</a>
-      <a class="btn s" href="https://github.com/dearizkyaulia16-netizen/web-semikondukto/releases/latest" target="_blank" rel="noopener">Unduh GUI Desktop</a>
-      <a class="btn s" href="https://github.com/dearizkyaulia16-netizen/web-semikondukto" target="_blank" rel="noopener">Kode Sumber</a>
+      <a class="btn s" href="https://github.com/dearizkyaulia16-netizen/web-semikonduktor/releases/latest" target="_blank" rel="noopener">Unduh GUI Desktop</a>
+      <a class="btn s" href="https://github.com/dearizkyaulia16-netizen/web-semikonduktor" target="_blank" rel="noopener">Kode Sumber</a>
     </div>
     <p style="margin-top:16px;color:var(--mut);font-size:15px">GUI Desktop dijalankan di komputer tanpa browser. Unduh berkas rilis terbaru pada halaman GitHub Releases.</p>
   </div></div>
@@ -350,7 +350,7 @@ flowchart TD
 <footer>
   <h2>Terima kasih</h2>
   <a class="btn s" href="#beranda">Kembali ke Beranda</a>
-  <p style="margin-top:18px">Web Semikondukto &middot; Material Physics &middot; UPI</p>
+  <p style="margin-top:18px">Web semikonduktor &middot; Material Physics &middot; UPI</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
