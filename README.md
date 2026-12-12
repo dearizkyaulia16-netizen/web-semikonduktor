@@ -1,8 +1,8 @@
-# Web Semikondukto – Penganalisis Semikonduktor
+# Web Semikonduktor – Penganalisis Semikonduktor
 
 **Kelas Fisika B, Universitas Pendidikan Indonesia**
 
-Website: https://dearizkyaulia16-netizen.github.io/web-semikondukto/
+Website: https://dearizkyaulia16-netizen.github.io/web-semikonduktor/
 
 ## Anggota Kelompok
 
@@ -15,7 +15,7 @@ Kelas Fisika B, Universitas Pendidikan Indonesia
 
 ## Deskripsi Proyek
 
-Web Semikondukto merupakan aplikasi berbasis web yang dikembangkan untuk membantu menganalisis karakteristik listrik material semikonduktor berdasarkan data suhu dan resistivitas.
+Web Semikonduktor merupakan aplikasi berbasis web yang dikembangkan untuk membantu menganalisis karakteristik listrik material semikonduktor berdasarkan data suhu dan resistivitas.
 
 Tampilan dashboard interaktif dibuat dengan HTML, CSS, dan JavaScript, sedangkan pengolahan dan analisis data dengan Python tersedia pada `web_app.py` dan `analisis_ml.py`.
 
@@ -58,7 +58,7 @@ Bagaimana pengaruh temperatur terhadap resistivitas dan konduktivitas silikon ti
 ## Struktur Proyek
 
 ```
-web-semikondukto/
+web-semikonduktor/
 ├── index.html                  # halaman utama website
 ├── app.js                      # logika upload, perhitungan, grafik, dan tabel
 ├── desktop.js                  # tampilan desktop (jendela dan taskbar)
@@ -112,7 +112,7 @@ Selisih relatif dihitung dalam persen. Pembandingan hanya bermakna jika resistiv
 
 ## Cara Menjalankan
 
-**Versi website.** Buka https://dearizkyaulia16-netizen.github.io/web-semikondukto/ lalu:
+**Versi website.** Buka https://dearizkyaulia16-netizen.github.io/web-semikonduktor/ lalu:
 
 1. Buka menu **Electric Analyzer**, upload file dataset (CSV atau Excel), dan klik **Analisis Data**.
 2. Buka menu **Wave Laboratory** untuk melihat grafik, animasi, serta hasil regresi dan prediksi.
