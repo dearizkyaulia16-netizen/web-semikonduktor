@@ -6,10 +6,12 @@ Website: https://dearizkyaulia16-netizen.github.io/web-semikondukto/
 
 ## Anggota Kelompok
 
-| No | Nama | NIM |
-|----|------|-----|
-| 1  | Dea Rizky Aulia | 2607047 |
-| 2  | Shella Putri Nur Aini | 2603242 |
+Kelas Fisika B, Universitas Pendidikan Indonesia
+
+| Nama | NIM | Peran |
+|---|---|---|
+| Dea Rizky Aulia | 2607047 | Pembuat Website |
+| Shella Putri Nur Aini | 2603242 | Pencari Data |
 
 ## Deskripsi Proyek
 
